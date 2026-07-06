@@ -1,0 +1,32 @@
+{
+  "name": "Renovación de Licencia de Conducir",
+  "slug": "renovacion-licencia-conducir",
+  "institution": "SEGIP",
+  "category": "Vehículos",
+  "scope": "NACIONAL",
+  "description": "Renovación de la licencia de conducir boliviana por vencimiento, gestionada por el SEGIP. La licencia habilita la conducción de vehículos según su categoría (A, B, C, etc.).",
+  "requirements": [
+    { "item": "Cédula de identidad vigente", "detail": "Original.", "required": true },
+    { "item": "Licencia de conducir anterior", "detail": "Aunque esté vencida.", "required": true },
+    { "item": "Certificado médico", "detail": "Emitido por centros médicos autorizados (incluye examen de vista).", "required": true },
+    { "item": "Comprobante de pago del trámite", "detail": "Según la categoría de la licencia.", "required": true }
+  ],
+  "steps": [
+    { "order": 1, "title": "Obtener el certificado médico", "description": "Realizate el examen médico en un centro autorizado." },
+    { "order": 2, "title": "Pagar el valor del trámite", "description": "En las entidades financieras autorizadas por el SEGIP, según la categoría." },
+    { "order": 3, "title": "Acudir a la oficina del SEGIP", "description": "Presentá los requisitos; se capturan datos biométricos." },
+    { "order": 4, "title": "Recoger la licencia renovada", "description": "Según el plazo que indique la oficina." }
+  ],
+  "estimatedCost": null,
+  "currency": "BOB",
+  "estimatedTime": "1 a 3 días hábiles",
+  "officialUrl": "https://www.segip.gob.bo",
+  "forms": [],
+  "tips": [
+    "El costo varía según la categoría de la licencia; consultá el arancel vigente del SEGIP antes de pagar.",
+    "Si tu licencia venció hace mucho tiempo, consultá si corresponde renovación o un nuevo examen.",
+    "Conducir con licencia vencida genera multas de Tránsito: renovala con anticipación."
+  ],
+  "lastVerifiedAt": null,
+  "variants": []
+}

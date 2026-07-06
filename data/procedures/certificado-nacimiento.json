@@ -1,0 +1,30 @@
+{
+  "name": "Certificado de Nacimiento",
+  "slug": "certificado-nacimiento",
+  "institution": "SERECI",
+  "category": "Identificación",
+  "scope": "NACIONAL",
+  "description": "Emisión del certificado de nacimiento por el Servicio de Registro Cívico (SERECI), dependiente del Órgano Electoral Plurinacional. Es la base para obtener la cédula de identidad y otros documentos.",
+  "requirements": [
+    { "item": "Datos del titular", "detail": "Nombres completos, fecha y lugar de nacimiento, nombres de los padres.", "required": true },
+    { "item": "Cédula de identidad del solicitante", "detail": "Si el titular ya tiene CI, la solicitud es más rápida.", "required": false }
+  ],
+  "steps": [
+    { "order": 1, "title": "Acudir a una oficina del SERECI o usar el servicio en línea", "description": "El SERECI tiene oficinas departamentales y puntos de atención; también existe emisión digital con firma electrónica." },
+    { "order": 2, "title": "Solicitar el certificado", "description": "Proporcioná los datos del titular para ubicar la partida de nacimiento." },
+    { "order": 3, "title": "Pagar el valor correspondiente", "description": "Los duplicados tienen costo; verificá el arancel vigente." },
+    { "order": 4, "title": "Recibir el certificado", "description": "Entrega inmediata si la partida está digitalizada." }
+  ],
+  "estimatedCost": null,
+  "currency": "BOB",
+  "estimatedTime": "Inmediato si la partida está digitalizada",
+  "officialUrl": "https://www.oep.org.bo/sereci/",
+  "forms": [],
+  "tips": [
+    "Si la partida es antigua y no está digitalizada, el trámite puede requerir búsqueda en libros físicos y demorar más.",
+    "Revisá que todos los datos estén correctos al recibirlo: las correcciones de partida son un trámite aparte y más largo.",
+    "Para trámites en el exterior puede requerirse certificado con apostilla; pedilo con esa aclaración."
+  ],
+  "lastVerifiedAt": null,
+  "variants": []
+}

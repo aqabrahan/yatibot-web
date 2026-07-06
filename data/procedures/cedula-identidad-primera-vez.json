@@ -1,0 +1,31 @@
+{
+  "name": "Cédula de Identidad — Primera vez",
+  "slug": "cedula-identidad-primera-vez",
+  "institution": "SEGIP",
+  "category": "Identificación",
+  "scope": "NACIONAL",
+  "description": "Obtención de la cédula de identidad boliviana por primera vez, emitida por el Servicio General de Identificación Personal (SEGIP). Es el documento de identificación oficial para todos los ciudadanos bolivianos y es requisito para casi cualquier otro trámite.",
+  "requirements": [
+    { "item": "Certificado de nacimiento original", "detail": "Emitido por el SERECI. Debe ser computarizado (no manuscrito antiguo).", "required": true },
+    { "item": "Presencia física del titular", "detail": "El trámite es personal, se toman huellas y fotografía en oficina.", "required": true },
+    { "item": "Para menores de edad: presencia del padre, madre o tutor", "detail": "Con su propia cédula de identidad vigente.", "required": false }
+  ],
+  "steps": [
+    { "order": 1, "title": "Obtener el certificado de nacimiento", "description": "Si no lo tenés, solicitalo en cualquier oficina del SERECI o en línea." },
+    { "order": 2, "title": "Pagar el valor del trámite", "description": "El pago se realiza en las cajas autorizadas o entidades bancarias señaladas por el SEGIP." },
+    { "order": 3, "title": "Acudir a una oficina del SEGIP", "description": "Presentá el certificado de nacimiento y el comprobante de pago. Se capturan datos biométricos (huellas, foto, firma)." },
+    { "order": 4, "title": "Recoger la cédula", "description": "La entrega suele ser el mismo día o en las fechas indicadas por la oficina." }
+  ],
+  "estimatedCost": 17,
+  "currency": "BOB",
+  "estimatedTime": "1 día hábil (puede variar según la oficina)",
+  "officialUrl": "https://www.segip.gob.bo",
+  "forms": [],
+  "tips": [
+    "Andá temprano: en oficinas centrales las filas se forman desde antes de la apertura.",
+    "Verificá que los datos de tu certificado de nacimiento estén correctos antes de iniciar el trámite; errores ahí retrasan todo.",
+    "La primera cédula para recién nacidos y menores puede tener condiciones especiales, consultá en la oficina del SEGIP."
+  ],
+  "lastVerifiedAt": null,
+  "variants": []
+}

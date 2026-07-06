@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# YatiBot Web
 
-## Getting Started
+Sitio público de YatiBot — asistente IA de trámites bolivianos. Este repo es el **canal de adquisición**: páginas SEO por trámite (y por ciudad) + chat. La app nativa ([yatibot-app](https://github.com/aqabrahan/yatibot-app)) es el canal de retención; la API ([yatibot-api](https://github.com/aqabrahan/yatibot-api)) sirve el chat RAG.
 
-First, run the development server:
+## Stack
+
+- **Next.js 16** (App Router, SSG) + TypeScript
+- **Tailwind CSS v4** — design tokens como CSS variables en `app/globals.css` (`:root` + `@theme`): cambiar marca/theme = editar un archivo
+- Fuentes self-hosted vía `next/font` (Sora display + Inter body) — cero requests externos
+
+## Rutas
+
+| Ruta | Tipo | Descripción |
+|---|---|---|
+| `/` | Static | Home: caja de pregunta + guías + funnel app |
+| `/tramites` | Dynamic | Índice con filtro por categoría |
+| `/tramites/[slug]` | SSG | Guía por trámite con JSON-LD `HowTo` + `FAQPage` |
+| `/tramites/[slug]/[ciudad]` | SSG | Variante municipal (ej. `/tramites/licencia-funcionamiento/la-paz`) |
+| `/chat` | Dynamic | Chat con Yati (cliente, consume yatibot-api; `noindex`) |
+| `/sitemap.xml`, `/robots.txt` | Static | Generados desde los datos |
+
+## Datos
+
+Hoy el sitio lee los JSON de `data/procedures/` (copia de los canónicos de yatibot-api) — **builds y deploys sin infraestructura**. Cuando la API + DB estén en producción, apuntar `lib/data.ts` a la API (documentado en el propio archivo).
+
+Al agregar/actualizar trámites en yatibot-api, sincronizar:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cp ../yatibot-api/data/procedures/*.json data/procedures/ && npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Desarrollo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cp .env.example .env.local   # configurar NEXT_PUBLIC_API_URL para el chat
+npm install
+npm run dev                  # http://localhost:3000 (usar PORT=3001 si la API ocupa el 3000)
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deploy
 
-## Learn More
+Vercel o Cloudflare Pages (free tier). Configurar env vars de `.env.example`. El chat requiere la API desplegada y `CORS_ORIGIN` de la API apuntando al dominio del sitio.
 
-To learn more about Next.js, take a look at the following resources:
+## Design system
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Tokens en `app/globals.css`: paleta papel cálido + azul andino (`#1B4F72`, compartido con la app) + terracota de acción, franja aguayo como firma de marca, mobile-first, targets táctiles ≥44px, números tabulares.

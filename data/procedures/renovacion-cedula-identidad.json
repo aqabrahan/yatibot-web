@@ -1,0 +1,31 @@
+{
+  "name": "Renovación de Cédula de Identidad",
+  "slug": "renovacion-cedula-identidad",
+  "institution": "SEGIP",
+  "category": "Identificación",
+  "scope": "NACIONAL",
+  "description": "Renovación de la cédula de identidad boliviana por vencimiento, deterioro, extravío o cambio de datos, gestionada por el SEGIP.",
+  "requirements": [
+    { "item": "Cédula de identidad anterior", "detail": "Si está vencida o deteriorada, presentala igual.", "required": true },
+    { "item": "En caso de extravío o robo: constancia de denuncia", "detail": "Denuncia ante la FELCC o declaración según lo que exija la oficina.", "required": false },
+    { "item": "Presencia física del titular", "detail": "Se actualizan datos biométricos.", "required": true }
+  ],
+  "steps": [
+    { "order": 1, "title": "Pagar el valor del trámite", "description": "En cajas autorizadas o entidades bancarias señaladas por el SEGIP." },
+    { "order": 2, "title": "Acudir a una oficina del SEGIP", "description": "Presentá tu cédula anterior (o denuncia de extravío) y el comprobante de pago." },
+    { "order": 3, "title": "Captura biométrica", "description": "Se toman huellas, fotografía y firma actualizadas." },
+    { "order": 4, "title": "Recoger la nueva cédula", "description": "Entrega el mismo día o según indique la oficina." }
+  ],
+  "estimatedCost": 17,
+  "currency": "BOB",
+  "estimatedTime": "1 día hábil (puede variar según la oficina)",
+  "officialUrl": "https://www.segip.gob.bo",
+  "forms": [],
+  "tips": [
+    "Renovar antes del vencimiento te evita problemas en trámites bancarios y viajes.",
+    "El SEGIP tiene puntos de atención en centros comerciales de algunas ciudades con menos fila que las oficinas centrales.",
+    "Si cambiaste de estado civil o domicilio, llevá la documentación de respaldo para actualizar los datos."
+  ],
+  "lastVerifiedAt": null,
+  "variants": []
+}

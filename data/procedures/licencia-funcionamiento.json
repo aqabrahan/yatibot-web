@@ -1,0 +1,79 @@
+{
+  "name": "Licencia de Funcionamiento para Actividades Económicas",
+  "slug": "licencia-funcionamiento",
+  "institution": "Gobierno Municipal",
+  "category": "Empresa",
+  "scope": "MUNICIPAL",
+  "description": "Autorización municipal para operar una actividad económica (tienda, restaurante, oficina, taller, etc.) en un municipio. Cada gobierno municipal define sus propios requisitos, costos y plazos, por lo que el trámite varía según la ciudad.",
+  "requirements": [
+    { "item": "Cédula de identidad del titular o representante legal", "detail": "Original y fotocopia.", "required": true },
+    { "item": "NIT", "detail": "Certificado de inscripción al Padrón de Contribuyentes.", "required": true },
+    { "item": "Croquis de ubicación del establecimiento", "detail": "Con referencia de calles.", "required": true },
+    { "item": "Documento que acredite el uso del inmueble", "detail": "Folder de propiedad, contrato de alquiler o anticrético.", "required": true }
+  ],
+  "steps": [
+    { "order": 1, "title": "Reunir los requisitos", "description": "Verificá la lista específica de tu municipio; puede haber requisitos adicionales según el rubro (salud, expendio de alimentos, etc.)." },
+    { "order": 2, "title": "Presentar la solicitud", "description": "En plataforma de atención al contribuyente del gobierno municipal o en línea si el municipio lo permite." },
+    { "order": 3, "title": "Inspección (si corresponde)", "description": "Algunos rubros requieren inspección técnica del local antes de la aprobación." },
+    { "order": 4, "title": "Pago y emisión de la licencia", "description": "Pagá la tasa correspondiente y recogé tu licencia de funcionamiento." }
+  ],
+  "estimatedCost": null,
+  "currency": "BOB",
+  "estimatedTime": "5 a 15 días hábiles según el municipio y el rubro",
+  "officialUrl": null,
+  "forms": [],
+  "tips": [
+    "Rubros sensibles (alimentos, salud, educación, expendio de bebidas) tienen requisitos adicionales en casi todos los municipios.",
+    "Operar sin licencia expone a multas y clausura del establecimiento.",
+    "La licencia suele requerir renovación periódica: anotá la fecha de vencimiento."
+  ],
+  "lastVerifiedAt": null,
+  "variants": [
+    {
+      "level": "MUNICIPAL",
+      "municipality": "La Paz",
+      "department": "La Paz",
+      "extraRequirements": [
+        { "item": "Registro en el sistema del GAMLP", "detail": "El Gobierno Autónomo Municipal de La Paz gestiona el trámite a través de sus plataformas digitales (iGob 24/7).", "required": true }
+      ],
+      "estimatedCost": null,
+      "estimatedTime": "5 a 10 días hábiles",
+      "officialUrl": "https://www.lapaz.bo",
+      "tips": [
+        "En La Paz gran parte del trámite puede iniciarse en línea a través de iGob 24/7.",
+        "Verificá el patrón de uso de suelos (LUSU) de tu zona antes de alquilar un local: no todos los rubros están permitidos en todas las zonas."
+      ],
+      "notes": "Los requisitos exactos dependen del rubro y la categoría de la actividad económica. Verificar en la plataforma del GAMLP."
+    },
+    {
+      "level": "MUNICIPAL",
+      "municipality": "Santa Cruz de la Sierra",
+      "department": "Santa Cruz",
+      "extraRequirements": [
+        { "item": "Plano de ubicación aprobado o código catastral del inmueble", "detail": "Exigido por el Gobierno Autónomo Municipal de Santa Cruz de la Sierra según el rubro.", "required": true }
+      ],
+      "estimatedCost": null,
+      "estimatedTime": "5 a 15 días hábiles",
+      "officialUrl": "https://gmsantacruz.gob.bo",
+      "tips": [
+        "El GAMSC clasifica las actividades por categorías de impacto; las de mayor impacto requieren más documentación e inspección."
+      ],
+      "notes": "Verificar requisitos vigentes en la Dirección de Recaudaciones del GAMSC."
+    },
+    {
+      "level": "MUNICIPAL",
+      "municipality": "Cochabamba",
+      "department": "Cochabamba",
+      "extraRequirements": [
+        { "item": "Formulario de solicitud del GAM Cochabamba", "detail": "Obtenible en plataformas de atención del municipio.", "required": true }
+      ],
+      "estimatedCost": null,
+      "estimatedTime": "5 a 15 días hábiles",
+      "officialUrl": "https://cochabamba.bo",
+      "tips": [
+        "Consultá si tu rubro requiere además certificación de la Intendencia Municipal (alimentos y bebidas)."
+      ],
+      "notes": "Verificar requisitos vigentes en el GAM de Cochabamba."
+    }
+  ]
+}

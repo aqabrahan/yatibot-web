@@ -1,0 +1,32 @@
+{
+  "name": "Registro de NIT — Persona Natural",
+  "slug": "nit-persona-natural",
+  "institution": "SIN",
+  "category": "Impuestos",
+  "scope": "NACIONAL",
+  "description": "Inscripción al Padrón Nacional de Contribuyentes del Servicio de Impuestos Nacionales (SIN) para obtener el Número de Identificación Tributaria (NIT) como persona natural. Es obligatorio para emitir facturas y ejercer actividades económicas formales.",
+  "requirements": [
+    { "item": "Cédula de identidad vigente", "detail": "Del titular.", "required": true },
+    { "item": "Factura o aviso de cobranza de luz del domicilio fiscal", "detail": "Reciente (verificar antigüedad máxima aceptada).", "required": true },
+    { "item": "Croquis del domicilio fiscal y del domicilio habitual", "detail": "Puede dibujarse en el mismo sistema o adjuntarse.", "required": true },
+    { "item": "Correo electrónico activo", "detail": "Se usa para notificaciones y acceso a la oficina virtual.", "required": true }
+  ],
+  "steps": [
+    { "order": 1, "title": "Registro en línea", "description": "Ingresá al portal del SIN (impuestos.gob.bo) y completá el formulario de inscripción al Padrón Biométrico Digital." },
+    { "order": 2, "title": "Cargar documentos y datos", "description": "Subí los requisitos, elegí tu actividad económica y régimen tributario." },
+    { "order": 3, "title": "Agendar cita (si corresponde)", "description": "El sistema puede asignarte fecha y hora para verificación presencial en plataformas del SIN." },
+    { "order": 4, "title": "Verificación y emisión del NIT", "description": "Concluida la verificación, se emite el NIT y las credenciales de la oficina virtual." }
+  ],
+  "estimatedCost": 0,
+  "currency": "BOB",
+  "estimatedTime": "1 a 5 días hábiles",
+  "officialUrl": "https://www.impuestos.gob.bo",
+  "forms": [],
+  "tips": [
+    "El trámite es gratuito: desconfiá de tramitadores que cobren por 'agilizarlo'.",
+    "Elegí bien tu régimen tributario (General, Simplificado, etc.); cambiarlo después requiere otro trámite.",
+    "Guardá tus credenciales del SIAT/oficina virtual: las vas a necesitar para facturar y declarar."
+  ],
+  "lastVerifiedAt": null,
+  "variants": []
+}

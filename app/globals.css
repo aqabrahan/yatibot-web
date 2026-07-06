@@ -1,26 +1,109 @@
 @import "tailwindcss";
 
+/*
+ * YatiBot design tokens — single source of truth for brand/theme.
+ * To rebrand: edit the :root values below; every utility follows.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Surfaces: warm paper, not generic SaaS white */
+  --paper: #faf7f2;
+  --surface: #ffffff;
+  --surface-raised: #fffdf9;
+
+  /* Ink */
+  --ink: #22303e;
+  --ink-soft: #5a6478;
+  --ink-faint: #8b93a5;
+
+  /* Brand: andean blue (shared with the native app) */
+  --primary: #1b4f72;
+  --primary-strong: #143d59;
+  --primary-soft: #eaf2f8;
+
+  /* Action accent: andean earth / terracotta */
+  --accent: #a94e16;
+  --accent-strong: #8e3f0f;
+  --accent-soft: #fbeee2;
+
+  /* Semantic */
+  --success: #1e8449;
+  --success-soft: #e8f6ee;
+  --warning: #b9770e;
+  --warning-soft: #fdf3e3;
+
+  --line: #e7e1d6;
+
+  /* Aguayo stripe — the brand signature band */
+  --aguayo-1: #e1315b;
+  --aguayo-2: #f28c28;
+  --aguayo-3: #d4a017;
+  --aguayo-4: #2e86c1;
+  --aguayo-5: #16a085;
+  --aguayo-6: #7d3c98;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-line: var(--line);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Brand signature: thin woven-textile band (aguayo) */
+.aguayo-stripe {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--aguayo-1) 0%,
+    var(--aguayo-1) 16.6%,
+    var(--aguayo-2) 16.6%,
+    var(--aguayo-2) 33.3%,
+    var(--aguayo-3) 33.3%,
+    var(--aguayo-3) 50%,
+    var(--aguayo-4) 50%,
+    var(--aguayo-4) 66.6%,
+    var(--aguayo-5) 66.6%,
+    var(--aguayo-5) 83.3%,
+    var(--aguayo-6) 83.3%,
+    var(--aguayo-6) 100%
+  );
+  background-size: 220px 100%;
+}
+
+/* Costs, times: tabular figures so numbers never dance */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
